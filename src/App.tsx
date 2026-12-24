@@ -1,0 +1,1 @@
+import React from 'react';export default function App(){return React.createElement('div',null,React.createElement('h1',null,'Sri Lakshmi Marriage Decorations'),React.createElement('p',null,'Elegant wedding and muhurtam decorations'));}
